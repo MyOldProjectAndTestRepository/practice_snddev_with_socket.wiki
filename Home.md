@@ -10,6 +10,7 @@
 * 해결 : export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib64
 
 ## vimrc 세팅
+```vimrc
 set hlsearch " 검색어 하이라이팅
 set nu " 줄번호
 set autoindent " 자동 들여쓰기
@@ -42,3 +43,4 @@ augroup filetype
 au! BufRead,BufNewFile *.sc,*.pc set filetype=c
 augroup END
 autocmd ColorScheme * highlight WhiteSpaces gui=undercurl guifg=LightGray | match WhiteSpaces / \+/
+```
