@@ -8,3 +8,37 @@
 ![LD_LIBRARY_PATH](https://github.com/user-attachments/assets/8bef06d5-150a-4a4b-87ee-a3eb1fc176a3)
 * 원인 : 라이브러리를 OS에서 찾지 못해서 벌어지는 현상
 * 해결 : export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib64
+
+## vimrc 세팅
+set hlsearch " 검색어 하이라이팅
+set nu " 줄번호
+set autoindent " 자동 들여쓰기
+set scrolloff=2
+set wildmode=longest,list
+set ts=4 " tag select
+set sts=4 " st select
+set sw=1 " 스크롤바 너비
+set autowrite " 다른 파일로 넘어갈 때 자동 저장
+set autoread " 작업 중인 파일 외부에서 변경됐을 경우 자동으로 불러옴
+set cindent " C언어 자동 들여쓰기
+set bs=eol,start,indent
+set history=256
+set laststatus=2 " 상태바 표시 항상
+" set paste " 붙여넣기 계단현상 없애기
+set shiftwidth=4 " 자동 들여쓰기 너비 설정
+set showmatch " 일치하는 괄호 하이라이팅
+set smartcase " 검색시 대소문자 구별
+set smartindent
+set softtabstop=4
+set ruler " 현재 커서 위치 표시
+set incsearch
+set statusline=\ %<%l:%v\ [%P]%=%a\ %h%m%r\ %F
+set expandtab       " 탭을 스페이스로 변환
+set tabstop=4       " 탭을 4개의 스페이스로 설정
+set shiftwidth=4    " 자동 들여쓰기 시 4개의 스페이스 사용
+set softtabstop=4   " 스페이스로 탭을 4개로 처리
+syntax on
+augroup filetype
+au! BufRead,BufNewFile *.sc,*.pc set filetype=c
+augroup END
+autocmd ColorScheme * highlight WhiteSpaces gui=undercurl guifg=LightGray | match WhiteSpaces / \+/
