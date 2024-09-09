@@ -1,4 +1,7 @@
 # save img
+## update ojt full course
+![20240909_140627](https://github.com/user-attachments/assets/0b072353-b4c7-4b7b-a18f-3076e655656a)
+
 ## full img
 ![20240826_111422](https://github.com/user-attachments/assets/5f73fd8b-631f-4bdc-88b4-9b7825746250)
 
