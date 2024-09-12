@@ -47,3 +47,6 @@ au! BufRead,BufNewFile *.sc,*.pc set filetype=c
 augroup END
 autocmd ColorScheme * highlight WhiteSpaces gui=undercurl guifg=LightGray | match WhiteSpaces / \+/
 ```
+
+## 3GPP img
+![image](https://github.com/user-attachments/assets/4e95c5e5-4226-4916-82c9-930047544b85)
