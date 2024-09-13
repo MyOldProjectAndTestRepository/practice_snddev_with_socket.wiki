@@ -52,4 +52,5 @@ autocmd ColorScheme * highlight WhiteSpaces gui=undercurl guifg=LightGray | matc
 ![image](https://github.com/user-attachments/assets/4e95c5e5-4226-4916-82c9-930047544b85)
 ![image](https://github.com/user-attachments/assets/7229cb79-10e7-4edf-a868-116c986caa84)
 ![image](https://github.com/user-attachments/assets/a077a8a2-f5b4-4587-a5b7-a21c14ef2c47)
+![image](https://github.com/user-attachments/assets/f690cb93-26d4-4be4-a81b-66da5c5650eb)
 
